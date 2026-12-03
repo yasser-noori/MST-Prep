@@ -150,7 +150,7 @@ E. 96 m²
 
 ### Q11
 
-A bag holds three blue counters and two yellow counters. You draw two counters at random without putting the first one back. What is the probability that they have different colours?
+A bag holds three blue counters and two yellow counters. You draw two counters at random without putting the first one back. What is the probability that they have different colours? Treat each physical counter as distinct. Each possible pair of first and second draws is equally likely, so divide the number of pairs with different colours by the total number of pairs.
 
 A. 3/5
 
@@ -383,7 +383,7 @@ E. 4 N right
 
 ### Q26
 
-Researchers counted beetles using equal-sized plots. They sampled two meadow plots with 8 and 12 beetles and four forest plots with 6, 7, 8 and 11 beetles. Which comparison best accounts for the unequal number of plots?
+Researchers counted beetles using equal-sized plots. They sampled two meadow plots with 8 and 12 beetles and four forest plots with 6, 7, 8 and 11 beetles. To find the average for a habitat, add its beetle counts and divide by the number of plots sampled there. Which comparison is correct?
 
 A. The meadow had 2 more beetles per sampled plot on average.
 
