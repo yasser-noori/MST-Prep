@@ -451,4 +451,4 @@ D. Move it 1 mark right.
 
 E. Move it 1½ marks left.
 
-[Checkyour answers after the test](Test-1-key.md).
+[Check your answers after the test](Test-1-key.md).
